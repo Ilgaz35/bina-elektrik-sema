@@ -50,3 +50,14 @@ export function routes(a) {
  return result
 }
 export const available=f=>nets.filter(a=>f===0||!['O2','O3'].includes(a.id))
+const dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1],a[2]-b[2])
+export const length=p=>p.slice(1).reduce((s,q,i)=>s+dist(p[i],q),0)
+// Animasyon için kaynaktan yüke doğru ağaç. d, yol başlangıcının panoya kablo boyunca uzaklığıdır.
+// routes() ile aynı hatları kaplar, ancak ana hat üzerinde geri dönüş içermez. Böylece akış yönü tektir.
+export function flows(a){
+const first=routes(a)[0],[bx,bz,h]=first.at(-1),d=length(first),xs=a.nodes.map(n=>n[0]),out=[{p:first,d:0}]
+for(const x of [Math.min(bx,...xs),Math.max(bx,...xs)])if(x!==bx)out.push({p:[[bx,bz,h],[x,bz,h]],d})
+a.nodes.forEach((n,i)=>out.push({p:[[n[0],bz,h],[n[0],n[1],h],n.slice(0,3)],d:d+Math.abs(n[0]-bx),node:i}))
+return out}
+// 230 V, güç katsayısı 1 kabulüyle örnek akım.
+export const amps=w=>(w/230).toLocaleString('tr-TR',{maximumFractionDigits:1})+' A'

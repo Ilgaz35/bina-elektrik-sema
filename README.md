@@ -26,7 +26,7 @@ Dört katlı bir konutun gezilebilir Three.js modeli, elektrik ön projesi ve su
 
 Başlangıç noktası [Vera/plan.js](Vera/plan.js). Kat ölçüleri, duvarlar, oda kameraları, panolar, devreler ve tesisat güzergâhları bu dosyada tanımlanır. Üretilen HTML yerine kaynakları düzenleyin. Tüm kod ve görseller ana dalda normal Git dosyaları olarak tutulur. Alt modül veya Git LFS gerekmez.
 
-- **Mimari ve malzemeler** — [head.js](Vera/head.js), [interior.js](Vera/interior.js), [model.js](Vera/model.js)
+- **Mimari ve malzemeler** — [head.js](Vera/head.js), [kit.js](Vera/kit.js), [textures.js](Vera/textures.js), [interior.js](Vera/interior.js), [model.js](Vera/model.js)
 - **Gezinti ve arayüz** — [app.js](Vera/app.js), [walk.js](Vera/walk.js), [ui.js](Vera/ui.js), [template.html](Vera/template.html)
 - **Elektrik şeması ve raporlar** — [schema.js](Vera/schema.js), [book.mjs](Vera/book.mjs)
 - **Çevrimdışı derleme ve görüntüler** — [build.cjs](Vera/build.cjs), [shoot.cjs](Vera/shoot.cjs)

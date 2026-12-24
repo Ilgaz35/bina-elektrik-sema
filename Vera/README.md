@@ -4,6 +4,9 @@ Dört katlı konut konsepti, çevrimdışı Three.js turu ve elektrik ön projes
 
 ## Gezinti
 
+- Sayfa açılınca 17 saniyelik sinematik oynar: ışıklar kat kat yanar, katlar ayrılır, enerji ana panodan dairelere yükselir. "Açılışı geç" düğmesi veya Esc ile geçin, film simgesiyle yeniden izleyin. Adresin sonuna `#atla` eklerseniz hiç oynamaz. Sistemde azaltılmış hareket açıksa atlanır.
+- Kat planı ve Elektrik görünümünde seçilen katın üstü açılır. Elektrik hatlarında ışık darbeleri ve oklar kaynaktan yüke enerji aktarımını gösterir. Alternatif akımda elektronların kendisi tek yönde ilerlemez. Sigorta düğmesi seçili devreyi keser.
+
 Hazır model için Vera.html dosyasını WebGL 2 destekli tarayıcıda açın. Sunucu veya internet bağlantısı gerekmez.
 
 - Dışarıda sürükleyerek binayı döndürün. Fare tekerleği veya + ve − düğmeleriyle yaklaşın.
@@ -25,8 +28,9 @@ Arşivi yazılabilir bir klasöre çıkarın. Node.js 24 ve Chrome ile test edil
 
 Derleme komutu bir üst dizindeki outputs klasörüne Vera.html yazar. shoot.cjs sunum karelerini yerel Chrome ile modelden üretir. book.mjs bu kareleri kullanarak iki PDF ile nokta listesini aynı outputs klasörüne yazar. qa.cjs temel etkileşimleri Chrome'da sınar.
 
-- head.js, interior.js ve model.js sırasıyla yapı elemanlarını, iç mekânı, çevreyi ve kat gösterimini içerir. Derleme bu parçaları scene.js olarak birleştirir.
-- app.js ve ui.js derlemede main.js dosyasında birleşir. template.html arayüz ve stil şablonudur.
+- textures.js kumaş, ahşap, mermer, metal ve yaprak dokularını kodla üretir. kit.js minder, örtü, perde ve torna gibi modelleme araçlarıdır. Hazır 3B model kullanılmaz.
+- head.js, interior.js ve model.js sırasıyla yapı elemanlarını, iç mekânı, çevreyi ve enerji akışını içerir. Derleme bu parçaları scene.js olarak birleştirir.
+- app.js ve ui.js derlemede main.js dosyasında birleşir. app.js görüntü hattını, geçişleri ve sinematiği tutar. Kamera hareket ederken çözünürlük cihaza göre düşer, kamera durunca tam kalite kare çizilir. template.html arayüz ve stil şablonudur.
 - plan.js mimari aksları, katları, elektrik devrelerini ve koordinatları tutar. schema.js tek hat çizimlerini üretir. walk.js merdiven hareketini hesaplar.
 - Nokta listesi UTF-8 ve noktalı virgül ayırıcı kullanır. Koordinatlar metredir. Kat kotu, zemin kata göre her katta 3,45 m artar.
 

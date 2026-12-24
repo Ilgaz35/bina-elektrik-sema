@@ -1,6 +1,6 @@
 const {chromium}=require('playwright-core'),fs=require('fs')
 ;(async()=>{
-let b=await chromium.launch({channel:'chrome',headless:true,args:['--enable-unsafe-swiftshader']})
+let b=await chromium.launch({channel:'chrome',headless:true,args:['--ignore-gpu-blocklist','--enable-unsafe-swiftshader']})
 try{
 let pg=await b.newPage({viewport:{width:1920,height:1200}})
 pg.on('pageerror',e=>console.log(e.message.slice(0,1200)))
