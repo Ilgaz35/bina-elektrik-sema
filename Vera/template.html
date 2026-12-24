@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>Vera Rezidans  ·  Mimari ve elektrik projesi</title>
+<style>/*fonts*/
+*{box-sizing:border-box}
+:root{--iv:#faf7ee;--mut:#d6d7d0;--g:#dbbd8c;--ink:#182322;--glass:#15201f9c;--line:1px solid #ffffff38;--pad:clamp(22px,3.5vw,72px)}
+body{background:#172321;color:var(--iv);font:14px M,Arial,sans-serif;margin:0;overflow:hidden;user-select:none}
+button,select{color:inherit;background:none;border:none;font:inherit;cursor:pointer;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:9px;white-space:nowrap;transition:background .16s,color .16s}
+button:hover{background:#ffffff24}button:active{transform:scale(.97)}
+button:focus-visible,select:focus-visible{outline:2px solid #e7bf7e;outline-offset:1px}
+button svg,span svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
+canvas,#shade,#tags,#loading{position:fixed;inset:0}canvas{touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+#shade,#tags{pointer-events:none}#shade{background:linear-gradient(180deg,#0d1b2a83,transparent 22%),linear-gradient(30deg,#061618db 0%,transparent 43%),linear-gradient(0deg,#091c226b,transparent 29%)}
+body[data-m="1"] #shade{background:linear-gradient(#101c233f,transparent 21%),linear-gradient(0deg,#22291e32,transparent 15%)}
+body[data-m="3"] #shade{background:radial-gradient(ellipse at 40% 49%,transparent 38%,#0b131877)}
+header,.row,.tools,nav,.pair,.glass,.stack,.side,.eyebrow,.controls{display:flex;align-items:center}
+header,.side,.controls,.stack,#hero,.foot,#elec,#pad,#map,#lamps{position:fixed}
+header{left:var(--pad);right:var(--pad);top:29px;justify-content:space-between;z-index:5;pointer-events:none}
+header>*,#tags button{pointer-events:auto}
+.brand{display:flex;align-items:center;gap:12px;text-shadow:0 1px 6px #0003}
+.brand:hover{background:none}.brand>svg{width:42px;height:44px;stroke-width:1.12}
+.brand b{font:30px/.95 C,Georgia;letter-spacing:5.8px}
+.brand small{display:block;letter-spacing:3.25px;font:8px M;letter-spacing:3.44px;margin-top:5px}
+.glass,nav,.side,.stack,#elec,#map,#pad{border:var(--line);background:var(--glass);box-shadow:0 6px 24px #10242713;backdrop-filter:blur(22px);border-radius:32px}
+nav{position:absolute;left:50%;transform:translateX(-50%);padding:5px;gap:1px}
+nav button, .pill{height:42px;padding:0 20px;border-radius:25px;font-size:13px}
+.on,button.on:hover,.cta{background:var(--iv);color:var(--ink)}
+.cta:hover{background:#ebdbbc}.tools{gap:12px}
+.pair{padding:4px}.circle{height:42px;width:42px;border-radius:50%}.pair button{width:36px;height:36px}
+#hero{bottom:6.5vh;left:var(--pad)}
+h1,h2,p{margin:0}h1{font:clamp(58px,6.05vw,116px)/1.03 C,Georgia;letter-spacing:-.045em;margin:13px 0 15px}
+.eyebrow,.cap{font-size:10px;letter-spacing:2.4px;color:#f0d4a5;text-transform:uppercase}
+.eyebrow:before{content:"";width:37px;height:1px;background:var(--g);margin-right:13px}
+.spec{font-size:14px;display:flex;align-items:center;gap:14px;letter-spacing:.22px}
+.spec i,.sep{display:block;width:1px;height:14px;background:#fff7}
+.actions{margin-top:29px;gap:11px}.actions button{height:48px;padding:0 24px;border-radius:30px;gap:16px}
+.actions .glass{background:#17242150}.actions .glass:hover{background:#fff2}
+.controls{bottom:6.5vh;right:var(--pad);gap:13px}.controls .glass{padding:3px}
+.controls span{font-size:12px;display:flex;align-items:center;gap:10px;margin-right:8px;text-shadow:0 1px 4px #14201c}
+.side{left:var(--pad);top:49%;transform:translateY(-50%);padding:5px;flex-direction:column;gap:3px}
+.side small{font-size:9px;letter-spacing:1px;margin:8px 0;color:#ead7b4}
+.stack{bottom:36px;left:var(--pad);padding:5px;gap:4px}
+select{appearance:none;font-size:14px;padding:8px 14px;text-align:center;outline:none}
+option{color:#222;background:#fff}#map{right:var(--pad);bottom:36px;width:182px;padding:12px 16px;border-radius:20px;text-align:center;font-size:11px}
+#map svg{display:block;width:100%;margin-bottom:8px;cursor:crosshair}
+#lamps{top:45%;right:var(--pad);flex-direction:column;padding:6px;border-radius:30px;gap:4px}
+#lamps button{font-size:11px;height:38px;border-radius:30px;padding:0 12px}
+#lamps .lit{color:#ffdc97;background:#f0bb581c}
+#pad{display:grid;grid-template-columns:repeat(3,38px);padding:6px;bottom:36px;left:50%;transform:translateX(-50%);border-radius:20px;touch-action:none}
+#pad button{width:38px;height:34px;border-radius:12px;touch-action:none}
+#pad button:first-child{grid-column:2}
+#pad button:nth-child(2){grid-column:1}
+.foot{bottom:32px;left:var(--pad);font-size:13px}.foot strong{font:36px C,Georgia;display:block}
+#tags button{position:absolute;transform:translate(-50%,-50%);font-size:11px;border-radius:22px;background:#142322cf;padding:7px 13px;box-shadow:0 3px 15px #14242d22}
+#tags button:before{content:"";border-radius:50%;width:6px;height:6px;background:#edcd93}
+#tags button:hover{background:var(--ink)}
+#elec{right:var(--pad);width:300px;bottom:30px;top:112px;display:flex;flex-direction:column;border-radius:24px;padding:20px;background:#101b21eb}
+#elec h2,dialog h2{font:34px/1.1 C,Georgia;letter-spacing:-.6px;margin:8px 0 12px}
+#list{overflow:auto;scrollbar-width:thin;scrollbar-color:#efe4cf40 transparent;margin:10px -5px 8px;flex:1}
+#list button,.key{display:flex;width:100%;justify-content:flex-start;padding:9px 7px;gap:10px;border-radius:8px;font-size:12px}
+#list button.pick{background:#ffffff1c}
+#list b,.key b{border-radius:4px;width:30px;background:color-mix(in srgb,currentColor 12%,transparent);padding:3px 0;font-size:11px}
+#list small,.key small{margin-left:auto;color:#b3c1bf}
+#detail{font-size:12px;line-height:1.6;color:#cfdbdb;margin-bottom:13px;border-top:var(--line);padding-top:12px}
+#elec .cta{flex-shrink:0}
+#loading{display:grid;place-content:center;text-align:center;background:#182726;z-index:10;transition:opacity .44s}
+#loading b{font:55px C;letter-spacing:11px}#loading small{margin-top:20px;letter-spacing:2px;color:#e1c794}
+dialog{width:min(860px,93vw);border:none;background:#f9f7f1;color:var(--ink);border-radius:24px;padding:34px;max-height:90dvh;overflow:auto;user-select:text}
+dialog::backdrop{background:#0b1b1fc4;backdrop-filter:blur(7px)}
+dialog .cap{color:#83643a}dialog h2{font-size:44px}dialog .close{position:absolute;right:22px;top:22px;border:1px solid #132b252b}
+dialog p{font-size:14px;line-height:1.75;margin:12px 0;color:#43504e}
+dialog .cta{background:#1c302e;color:white}dialog .cta:hover{background:#41605c}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}
+.stats div{border-top:1px solid #b6b5a8;padding:12px 0;font-size:12px}.stats b{font:34px C;display:block}
+#diagram{overflow:auto}#diagram svg{width:100%;min-width:620px;display:block}.chips{gap:6px;flex-wrap:wrap;margin:12px 0}.chips button{border:1px solid #aba999;height:30px;padding:0 12px}
+.help{font-size:12px;color:#56625d}
+[hidden]{display:none!important}
+body[data-m="1"] .brand,body[data-m="1"] .foot,body[data-m="1"] .controls span{color:#172521;text-shadow:none}
+body[data-m="3"] .controls{right:calc(var(--pad) + 320px);bottom:28px}
+@media(max-width:1060px){nav button{padding:0 12px;font-size:12px}.controls span{display:none}.brand b{font-size:26px}.brand>svg{width:33px}.brand small{letter-spacing:2.85px}}
+@media(max-width:870px){nav{top:62px}.brand{gap:7px}header{top:15px}.side{left:12px}#elec{top:142px;right:15px;width:270px}}
+@media(max-width:780px){
+:root{--pad:18px}nav{gap:1px;top:57px;padding:4px}nav button{height:38px;font-size:11px;padding:0 11px;gap:5px}
+nav button svg{width:15px}.tools{gap:8px}.brand small{margin-top:2px}
+#hero{bottom:29px}h1{font-size:54px}.actions{margin-top:19px}.actions button{font-size:12px;height:42px;padding:0 16px;gap:8px}
+.spec{gap:10px;font-size:12px}.eyebrow,.cap{font-size:9px}.controls{right:14px;bottom:37%}.controls .glass{flex-direction:column}
+.controls .sep{width:13px;height:1px}.circle,.pair button{width:34px;height:34px}
+#elec{top:auto;left:12px;right:12px;bottom:10px;width:auto;height:172px;padding:12px 14px;border-radius:17px}
+#elec h2{font:19px M;margin:0}#elec .cap,#detail{font-size:10px;margin:0;padding:3px;border:0}#elec .cta{position:absolute;top:12px;right:12px;height:34px;padding:0 12px;font-size:11px}
+#list{display:flex;gap:3px;margin:3px 0;flex:0 0 48px;overflow-x:auto;overflow-y:hidden}
+#list button{font-size:11px;width:auto;padding:5px;gap:4px}#list small{display:none}
+body[data-m="3"] .controls{bottom:38%;right:12px}.side{top:44%}#map{display:none}#pad{bottom:76px}
+.stack{bottom:17px;left:50%;transform:translateX(-50%);width:max-content}#lamps{top:41%;right:10px}#lamps button{padding:0 8px}
+#lamps button svg{display:none}#tags button{font-size:9px;padding:6px 7px;gap:4px}.foot strong{font-size:30px}.foot{bottom:18px}
+dialog{padding:23px}dialog h2{font-size:34px}.stats{grid-template-columns:repeat(2,1fr)}.stats b{font-size:25px}.stats div{padding:6px 0}
+}
+@media(max-width:480px){nav button{gap:4px;padding:0 9px;font-size:10.5px}.controls .circle{width:31px;height:32px}#shade{background:linear-gradient(#1428248a,transparent 30%,transparent 55%,#061615d6)}}
+@media(max-width:380px){nav button svg{display:none}h1{font-size:45px}}
+@media(max-height:580px){#hero{bottom:18px}h1{font-size:41px;margin:4px 0}.actions{margin-top:10px}.side{top:57%;gap:0}.side button{height:30px}#map,.eyebrow{display:none}#pad{left:auto;right:15px;bottom:16px;transform:none}.stack{left:18px;transform:none;bottom:14px}#lamps{flex-direction:row;top:33%}#elec{top:119px;bottom:10px;padding:10px;}#elec .cap,#elec h2{display:none}}
+body[data-m="3"] #tags button{border:1px solid var(--net);padding:3px 7px;font-size:10px;gap:5px;background:#101b21ed}
+body[data-m="3"] #tags button:before{background:var(--net);width:5px;height:5px}
+@media(max-width:780px){body[data-m="3"] #tags button:before{display:none}body[data-m="3"] #tags button{padding:2px 5px}}
+</style></head>
+<body data-m="0">
+<canvas id="world"></canvas><div id="shade"></div><div id="tags"></div>
+<header><button class="brand" data-mode="0" title="Başlangıç"><svg viewBox="0 0 42 44"><path d="M1 4h9l12 29L34 4h7L21 42zM14 4h5l5 13 5-13M5 4l15 35"/></svg><div><b>VERA</b><small>REZİDANS</small></div></button><nav id="nav"></nav><div class="tools" id="tools"></div></header>
+<div id="hero"><div class="eyebrow">Mimari proje &nbsp; / &nbsp; 01</div><h1>Vera Rezidans</h1>
+<div class="spec">4 kat<i></i>4 daire<i></i>2+1<i></i>120 m² brüt</div>
+<div class="row actions"><button class="cta" data-mode="2">İçeriyi gez <span data-i="go"></span></button><button class="glass" id="info"><span data-i="info"></span>Proje özeti</button></div></div>
+<div id="levels" class="side" hidden></div><div id="foot" class="foot" hidden></div><div class="stack" id="rooms" hidden></div>
+<div id="map" hidden></div><div id="pad" hidden></div><div class="glass" id="lamps" hidden></div><div class="controls" id="ctrl"></div>
+<aside id="elec" hidden><div class="cap" id="elhead"></div><h2>Elektrik tesisatı</h2><div id="list"></div><div id="detail"></div><button class="pill cta" id="schematic"><span data-i="schema"></span>Tek hat şeması</button></aside>
+<dialog id="dlg"><button class="circle close" id="close" aria-label="Kapat"><span data-i="close"></span></button><section id="content"></section></dialog>
+<div id="loading"><b>VERA</b><small>3B MODEL HAZIRLANIYOR</small></div>
+<script>window.addEventListener('error',e=>{if(!window.ready)document.getElementById('loading').textContent='3B model başlatılamadı. WebGL 2 ve donanım hızlandırması açık bir tarayıcı kullanın.'})</script><script>/*main*/</script></body></html>

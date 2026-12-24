@@ -1,0 +1,12 @@
+node_modules/
+Vera/main.js
+Vera/scene.js
+Vera/book.html
+Vera/mini*.jpg
+Vera/final*.jpg
+Vera/single*.jpg
+Vera/detail*.jpg
+.env
+.env.*
+.DS_Store
+Thumbs.db

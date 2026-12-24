@@ -1,0 +1,263 @@
+﻿Kat;Bölüm;Devre;Açıklama;Nokta;Tip;X (m);Z (m);Kat içi Y (m);Bina Y (m)
+Zemin kat;D01;A1;Salon ve mutfak;A1-1;Anahtar;-1,89;-1,65;1,10;1,10
+Zemin kat;D01;A1;Salon ve mutfak;A1-2;Armatür;-4,65;-2,50;3,08;3,08
+Zemin kat;D01;A1;Salon ve mutfak;A1-3;Armatür;-6,45;-2,50;3,08;3,08
+Zemin kat;D01;A1;Salon ve mutfak;A1-4;Armatür;-3,16;-2,50;3,08;3,08
+Zemin kat;D01;A1;Salon ve mutfak;A1-5;Armatür;-4,80;-1,22;3,08;3,08
+Zemin kat;D01;A1;Salon ve mutfak;A1-6;Armatür;-5,57;1,94;3,08;3,08
+Zemin kat;D01;A1;Salon ve mutfak;A1-7;Armatür;-2,80;0,69;3,08;3,08
+Zemin kat;D01;A1;Salon ve mutfak;A1-8;Armatür;0,05;0,69;3,08;3,08
+Zemin kat;D01;A1;Salon ve mutfak;A1-9;Armatür;0,05;3,20;3,08;3,08
+Zemin kat;D01;A1;Salon ve mutfak;A1-10;Armatür;-2,80;3,20;3,08;3,08
+Zemin kat;D01;A2;Odalar ve antre;A2-1;Anahtar;0,25;-3,86;1,10;1,10
+Zemin kat;D01;A2;Odalar ve antre;A2-2;Armatür;-0,67;-2,40;3,08;3,08
+Zemin kat;D01;A2;Odalar ve antre;A2-3;Armatür;-0,67;-0,70;3,08;3,08
+Zemin kat;D01;A2;Odalar ve antre;A2-4;Armatür;2,12;-0,70;3,08;3,08
+Zemin kat;D01;A2;Odalar ve antre;A2-5;Anahtar;3,12;-1,36;1,10;1,10
+Zemin kat;D01;A2;Odalar ve antre;A2-6;Armatür;5,22;-2,00;3,08;3,08
+Zemin kat;D01;A2;Odalar ve antre;A2-7;Anahtar;2,98;0,11;1,10;1,10
+Zemin kat;D01;A2;Odalar ve antre;A2-8;Armatür;4,52;2,00;3,08;3,08
+Zemin kat;D01;A3;Banyo ve teras;A3-1;Anahtar;2,09;-1,33;1,10;1,10
+Zemin kat;D01;A3;Banyo ve teras;A3-2;Armatür;1,80;-2,50;3,08;3,08
+Zemin kat;D01;A3;Banyo ve teras;A3-3;Armatür;1,80;-3,41;3,08;3,08
+Zemin kat;D01;A3;Banyo ve teras;A3-4;Anahtar;1,12;3,87;1,10;1,10
+Zemin kat;D01;A3;Banyo ve teras;A3-5;Armatür;-6,60;5,00;3,08;3,08
+Zemin kat;D01;A3;Banyo ve teras;A3-6;Armatür;-3,20;5,00;3,08;3,08
+Zemin kat;D01;A3;Banyo ve teras;A3-7;Armatür;0,00;5,00;3,08;3,08
+Zemin kat;D01;A3;Banyo ve teras;A3-8;Armatür;3,20;5,00;3,08;3,08
+Zemin kat;D01;A3;Banyo ve teras;A3-9;Armatür;6,60;5,00;3,08;3,08
+Zemin kat;D01;P1;Salon prizleri;P1-1;Priz;1,28;0,47;0,34;0,34
+Zemin kat;D01;P1;Salon prizleri;P1-2;Priz;1,28;1,85;0,34;0,34
+Zemin kat;D01;P1;Salon prizleri;P1-3;Priz;1,28;2,27;0,34;0,34
+Zemin kat;D01;P1;Salon prizleri;P1-4;Priz;1,28;3,36;0,34;0,34
+Zemin kat;D01;P1;Salon prizleri;P1-5;Priz;-7,37;3,64;0,34;0,34
+Zemin kat;D01;P1;Salon prizleri;P1-6;Priz;-7,37;-2,15;1,18;1,18
+Zemin kat;D01;P2;Odalar ve antre;P2-1;Priz;-1,89;-2,66;0,34;0,34
+Zemin kat;D01;P2;Odalar ve antre;P2-2;Priz;3,12;-1,89;0,34;0,34
+Zemin kat;D01;P2;Odalar ve antre;P2-3;Priz;4,22;-0,11;0,34;0,34
+Zemin kat;D01;P2;Odalar ve antre;P2-4;Priz;6,92;-0,11;0,34;0,34
+Zemin kat;D01;P2;Odalar ve antre;P2-5;Priz;7,37;-3,52;0,34;0,34
+Zemin kat;D01;P2;Odalar ve antre;P2-6;Priz;3,12;-3,36;0,34;0,34
+Zemin kat;D01;P2;Odalar ve antre;P2-7;Priz;3,50;0,11;0,34;0,34
+Zemin kat;D01;P2;Odalar ve antre;P2-8;Priz;5,89;0,11;0,34;0,34
+Zemin kat;D01;P2;Odalar ve antre;P2-9;Priz;7,37;3,68;0,34;0,34
+Zemin kat;D01;P3;Tezgâh prizleri;P3-1;Priz;-4,10;-3,86;1,19;1,19
+Zemin kat;D01;P3;Tezgâh prizleri;P3-2;Priz;-5,48;-3,86;1,19;1,19
+Zemin kat;D01;P3;Tezgâh prizleri;P3-3;Priz;-6,96;-3,86;1,19;1,19
+Zemin kat;D01;P4;Teras prizi;P4-1;Priz;1,41;4,15;0,64;0,64
+Zemin kat;D01;C1;Fırın;C1-1;Cihaz;-3,44;-3,86;0,60;0,60
+Zemin kat;D01;C2;Ocak;C2-1;Cihaz;-4,79;-3,86;0,60;0,60
+Zemin kat;D01;C3;Bulaşık makinesi;C3-1;Cihaz;-6,92;-3,86;0,60;0,60
+Zemin kat;D01;C4;Buzdolabı;C4-1;Cihaz;-2,61;-3,86;0,60;0,60
+Zemin kat;D01;C5;Çamaşır makinesi;C5-1;Cihaz;-2,12;-2,24;1,14;1,14
+Zemin kat;D01;C6;İklimlendirme;C6-1;Cihaz;-2,12;-2,46;2,61;2,61
+Zemin kat;D01;V1;Veri ve diafon;V1-1;Diafon;0,51;-3,86;1,14;1,14
+Zemin kat;D01;V1;Veri ve diafon;V1-2;Veri;1,28;1,48;0,38;0,38
+Zemin kat;D01;V1;Veri ve diafon;V1-3;Veri;3,42;0,11;0,38;0,38
+Zemin kat;D01;V1;Veri ve diafon;V1-4;Veri;7,37;-3,71;0,38;0,38
+Zemin kat;D01;Y1;Duman algılama;Y1-1;Algılama;-0,46;-0,39;3,08;3,08
+Zemin kat;D01;Y1;Duman algılama;Y1-2;Algılama;4,09;-1,95;3,08;3,08
+Zemin kat;D01;Y1;Duman algılama;Y1-3;Algılama;3,55;1,10;3,08;3,08
+Zemin kat;D01;Y1;Duman algılama;Y1-4;Algılama;-2,03;2,21;3,08;3,08
+Zemin kat;Ortak;O1;Hol ve merdiven;O1-1;Sensör;-2,21;-4,78;3,08;3,08
+Zemin kat;Ortak;O1;Hol ve merdiven;O1-2;Armatür;-0,40;-4,87;3,08;3,08
+Zemin kat;Ortak;O1;Hol ve merdiven;O1-3;Armatür;1,60;-6,47;3,08;3,08
+Zemin kat;Ortak;O1;Hol ve merdiven;O1-4;Armatür;1,60;-8,64;3,08;3,08
+Zemin kat;Ortak;O1;Hol ve merdiven;O1-5;Acil aydınlatma;0,61;-4,79;3,08;3,08
+Zemin kat;Ortak;O2;Asansör beslemesi;O2-1;Cihaz;-2,22;-6,66;2,80;2,80
+Zemin kat;Ortak;O3;Bahçe ve su ögesi;O3-1;Cihaz;-3,18;-5,82;0,70;0,70
+1. Kat;D02;A1;Salon ve mutfak;A1-1;Anahtar;-1,89;-1,65;1,10;4,55
+1. Kat;D02;A1;Salon ve mutfak;A1-2;Armatür;-4,65;-2,50;3,08;6,53
+1. Kat;D02;A1;Salon ve mutfak;A1-3;Armatür;-6,45;-2,50;3,08;6,53
+1. Kat;D02;A1;Salon ve mutfak;A1-4;Armatür;-3,16;-2,50;3,08;6,53
+1. Kat;D02;A1;Salon ve mutfak;A1-5;Armatür;-4,80;-1,22;3,08;6,53
+1. Kat;D02;A1;Salon ve mutfak;A1-6;Armatür;-5,57;1,94;3,08;6,53
+1. Kat;D02;A1;Salon ve mutfak;A1-7;Armatür;-2,80;0,69;3,08;6,53
+1. Kat;D02;A1;Salon ve mutfak;A1-8;Armatür;0,05;0,69;3,08;6,53
+1. Kat;D02;A1;Salon ve mutfak;A1-9;Armatür;0,05;3,20;3,08;6,53
+1. Kat;D02;A1;Salon ve mutfak;A1-10;Armatür;-2,80;3,20;3,08;6,53
+1. Kat;D02;A2;Odalar ve antre;A2-1;Anahtar;0,25;-3,86;1,10;4,55
+1. Kat;D02;A2;Odalar ve antre;A2-2;Armatür;-0,67;-2,40;3,08;6,53
+1. Kat;D02;A2;Odalar ve antre;A2-3;Armatür;-0,67;-0,70;3,08;6,53
+1. Kat;D02;A2;Odalar ve antre;A2-4;Armatür;2,12;-0,70;3,08;6,53
+1. Kat;D02;A2;Odalar ve antre;A2-5;Anahtar;3,12;-1,36;1,10;4,55
+1. Kat;D02;A2;Odalar ve antre;A2-6;Armatür;5,22;-2,00;3,08;6,53
+1. Kat;D02;A2;Odalar ve antre;A2-7;Anahtar;2,98;0,11;1,10;4,55
+1. Kat;D02;A2;Odalar ve antre;A2-8;Armatür;4,52;2,00;3,08;6,53
+1. Kat;D02;A3;Banyo ve teras;A3-1;Anahtar;2,09;-1,33;1,10;4,55
+1. Kat;D02;A3;Banyo ve teras;A3-2;Armatür;1,80;-2,50;3,08;6,53
+1. Kat;D02;A3;Banyo ve teras;A3-3;Armatür;1,80;-3,41;3,08;6,53
+1. Kat;D02;A3;Banyo ve teras;A3-4;Anahtar;1,12;3,87;1,10;4,55
+1. Kat;D02;A3;Banyo ve teras;A3-5;Armatür;-6,60;5,00;3,08;6,53
+1. Kat;D02;A3;Banyo ve teras;A3-6;Armatür;-3,20;5,00;3,08;6,53
+1. Kat;D02;A3;Banyo ve teras;A3-7;Armatür;0,00;5,00;3,08;6,53
+1. Kat;D02;A3;Banyo ve teras;A3-8;Armatür;3,20;5,00;3,08;6,53
+1. Kat;D02;A3;Banyo ve teras;A3-9;Armatür;6,60;5,00;3,08;6,53
+1. Kat;D02;P1;Salon prizleri;P1-1;Priz;1,28;0,47;0,34;3,79
+1. Kat;D02;P1;Salon prizleri;P1-2;Priz;1,28;1,85;0,34;3,79
+1. Kat;D02;P1;Salon prizleri;P1-3;Priz;1,28;2,27;0,34;3,79
+1. Kat;D02;P1;Salon prizleri;P1-4;Priz;1,28;3,36;0,34;3,79
+1. Kat;D02;P1;Salon prizleri;P1-5;Priz;-7,37;3,64;0,34;3,79
+1. Kat;D02;P1;Salon prizleri;P1-6;Priz;-7,37;-2,15;1,18;4,63
+1. Kat;D02;P2;Odalar ve antre;P2-1;Priz;-1,89;-2,66;0,34;3,79
+1. Kat;D02;P2;Odalar ve antre;P2-2;Priz;3,12;-1,89;0,34;3,79
+1. Kat;D02;P2;Odalar ve antre;P2-3;Priz;4,22;-0,11;0,34;3,79
+1. Kat;D02;P2;Odalar ve antre;P2-4;Priz;6,92;-0,11;0,34;3,79
+1. Kat;D02;P2;Odalar ve antre;P2-5;Priz;7,37;-3,52;0,34;3,79
+1. Kat;D02;P2;Odalar ve antre;P2-6;Priz;3,12;-3,36;0,34;3,79
+1. Kat;D02;P2;Odalar ve antre;P2-7;Priz;3,50;0,11;0,34;3,79
+1. Kat;D02;P2;Odalar ve antre;P2-8;Priz;5,89;0,11;0,34;3,79
+1. Kat;D02;P2;Odalar ve antre;P2-9;Priz;7,37;3,68;0,34;3,79
+1. Kat;D02;P3;Tezgâh prizleri;P3-1;Priz;-4,10;-3,86;1,19;4,64
+1. Kat;D02;P3;Tezgâh prizleri;P3-2;Priz;-5,48;-3,86;1,19;4,64
+1. Kat;D02;P3;Tezgâh prizleri;P3-3;Priz;-6,96;-3,86;1,19;4,64
+1. Kat;D02;P4;Teras prizi;P4-1;Priz;1,41;4,15;0,64;4,09
+1. Kat;D02;C1;Fırın;C1-1;Cihaz;-3,44;-3,86;0,60;4,05
+1. Kat;D02;C2;Ocak;C2-1;Cihaz;-4,79;-3,86;0,60;4,05
+1. Kat;D02;C3;Bulaşık makinesi;C3-1;Cihaz;-6,92;-3,86;0,60;4,05
+1. Kat;D02;C4;Buzdolabı;C4-1;Cihaz;-2,61;-3,86;0,60;4,05
+1. Kat;D02;C5;Çamaşır makinesi;C5-1;Cihaz;-2,12;-2,24;1,14;4,59
+1. Kat;D02;C6;İklimlendirme;C6-1;Cihaz;-2,12;-2,46;2,61;6,06
+1. Kat;D02;V1;Veri ve diafon;V1-1;Diafon;0,51;-3,86;1,14;4,59
+1. Kat;D02;V1;Veri ve diafon;V1-2;Veri;1,28;1,48;0,38;3,83
+1. Kat;D02;V1;Veri ve diafon;V1-3;Veri;3,42;0,11;0,38;3,83
+1. Kat;D02;V1;Veri ve diafon;V1-4;Veri;7,37;-3,71;0,38;3,83
+1. Kat;D02;Y1;Duman algılama;Y1-1;Algılama;-0,46;-0,39;3,08;6,53
+1. Kat;D02;Y1;Duman algılama;Y1-2;Algılama;4,09;-1,95;3,08;6,53
+1. Kat;D02;Y1;Duman algılama;Y1-3;Algılama;3,55;1,10;3,08;6,53
+1. Kat;D02;Y1;Duman algılama;Y1-4;Algılama;-2,03;2,21;3,08;6,53
+1. Kat;Ortak;O1;Hol ve merdiven;O1-1;Sensör;-2,21;-4,78;3,08;6,53
+1. Kat;Ortak;O1;Hol ve merdiven;O1-2;Armatür;-0,40;-4,87;3,08;6,53
+1. Kat;Ortak;O1;Hol ve merdiven;O1-3;Armatür;1,60;-6,47;3,08;6,53
+1. Kat;Ortak;O1;Hol ve merdiven;O1-4;Armatür;1,60;-8,64;3,08;6,53
+1. Kat;Ortak;O1;Hol ve merdiven;O1-5;Acil aydınlatma;0,61;-4,79;3,08;6,53
+2. Kat;D03;A1;Salon ve mutfak;A1-1;Anahtar;-1,89;-1,65;1,10;8,00
+2. Kat;D03;A1;Salon ve mutfak;A1-2;Armatür;-4,65;-2,50;3,08;9,98
+2. Kat;D03;A1;Salon ve mutfak;A1-3;Armatür;-6,45;-2,50;3,08;9,98
+2. Kat;D03;A1;Salon ve mutfak;A1-4;Armatür;-3,16;-2,50;3,08;9,98
+2. Kat;D03;A1;Salon ve mutfak;A1-5;Armatür;-4,80;-1,22;3,08;9,98
+2. Kat;D03;A1;Salon ve mutfak;A1-6;Armatür;-5,57;1,94;3,08;9,98
+2. Kat;D03;A1;Salon ve mutfak;A1-7;Armatür;-2,80;0,69;3,08;9,98
+2. Kat;D03;A1;Salon ve mutfak;A1-8;Armatür;0,05;0,69;3,08;9,98
+2. Kat;D03;A1;Salon ve mutfak;A1-9;Armatür;0,05;3,20;3,08;9,98
+2. Kat;D03;A1;Salon ve mutfak;A1-10;Armatür;-2,80;3,20;3,08;9,98
+2. Kat;D03;A2;Odalar ve antre;A2-1;Anahtar;0,25;-3,86;1,10;8,00
+2. Kat;D03;A2;Odalar ve antre;A2-2;Armatür;-0,67;-2,40;3,08;9,98
+2. Kat;D03;A2;Odalar ve antre;A2-3;Armatür;-0,67;-0,70;3,08;9,98
+2. Kat;D03;A2;Odalar ve antre;A2-4;Armatür;2,12;-0,70;3,08;9,98
+2. Kat;D03;A2;Odalar ve antre;A2-5;Anahtar;3,12;-1,36;1,10;8,00
+2. Kat;D03;A2;Odalar ve antre;A2-6;Armatür;5,22;-2,00;3,08;9,98
+2. Kat;D03;A2;Odalar ve antre;A2-7;Anahtar;2,98;0,11;1,10;8,00
+2. Kat;D03;A2;Odalar ve antre;A2-8;Armatür;4,52;2,00;3,08;9,98
+2. Kat;D03;A3;Banyo ve teras;A3-1;Anahtar;2,09;-1,33;1,10;8,00
+2. Kat;D03;A3;Banyo ve teras;A3-2;Armatür;1,80;-2,50;3,08;9,98
+2. Kat;D03;A3;Banyo ve teras;A3-3;Armatür;1,80;-3,41;3,08;9,98
+2. Kat;D03;A3;Banyo ve teras;A3-4;Anahtar;1,12;3,87;1,10;8,00
+2. Kat;D03;A3;Banyo ve teras;A3-5;Armatür;-6,60;5,00;3,08;9,98
+2. Kat;D03;A3;Banyo ve teras;A3-6;Armatür;-3,20;5,00;3,08;9,98
+2. Kat;D03;A3;Banyo ve teras;A3-7;Armatür;0,00;5,00;3,08;9,98
+2. Kat;D03;A3;Banyo ve teras;A3-8;Armatür;3,20;5,00;3,08;9,98
+2. Kat;D03;A3;Banyo ve teras;A3-9;Armatür;6,60;5,00;3,08;9,98
+2. Kat;D03;P1;Salon prizleri;P1-1;Priz;1,28;0,47;0,34;7,24
+2. Kat;D03;P1;Salon prizleri;P1-2;Priz;1,28;1,85;0,34;7,24
+2. Kat;D03;P1;Salon prizleri;P1-3;Priz;1,28;2,27;0,34;7,24
+2. Kat;D03;P1;Salon prizleri;P1-4;Priz;1,28;3,36;0,34;7,24
+2. Kat;D03;P1;Salon prizleri;P1-5;Priz;-7,37;3,64;0,34;7,24
+2. Kat;D03;P1;Salon prizleri;P1-6;Priz;-7,37;-2,15;1,18;8,08
+2. Kat;D03;P2;Odalar ve antre;P2-1;Priz;-1,89;-2,66;0,34;7,24
+2. Kat;D03;P2;Odalar ve antre;P2-2;Priz;3,12;-1,89;0,34;7,24
+2. Kat;D03;P2;Odalar ve antre;P2-3;Priz;4,22;-0,11;0,34;7,24
+2. Kat;D03;P2;Odalar ve antre;P2-4;Priz;6,92;-0,11;0,34;7,24
+2. Kat;D03;P2;Odalar ve antre;P2-5;Priz;7,37;-3,52;0,34;7,24
+2. Kat;D03;P2;Odalar ve antre;P2-6;Priz;3,12;-3,36;0,34;7,24
+2. Kat;D03;P2;Odalar ve antre;P2-7;Priz;3,50;0,11;0,34;7,24
+2. Kat;D03;P2;Odalar ve antre;P2-8;Priz;5,89;0,11;0,34;7,24
+2. Kat;D03;P2;Odalar ve antre;P2-9;Priz;7,37;3,68;0,34;7,24
+2. Kat;D03;P3;Tezgâh prizleri;P3-1;Priz;-4,10;-3,86;1,19;8,09
+2. Kat;D03;P3;Tezgâh prizleri;P3-2;Priz;-5,48;-3,86;1,19;8,09
+2. Kat;D03;P3;Tezgâh prizleri;P3-3;Priz;-6,96;-3,86;1,19;8,09
+2. Kat;D03;P4;Teras prizi;P4-1;Priz;1,41;4,15;0,64;7,54
+2. Kat;D03;C1;Fırın;C1-1;Cihaz;-3,44;-3,86;0,60;7,50
+2. Kat;D03;C2;Ocak;C2-1;Cihaz;-4,79;-3,86;0,60;7,50
+2. Kat;D03;C3;Bulaşık makinesi;C3-1;Cihaz;-6,92;-3,86;0,60;7,50
+2. Kat;D03;C4;Buzdolabı;C4-1;Cihaz;-2,61;-3,86;0,60;7,50
+2. Kat;D03;C5;Çamaşır makinesi;C5-1;Cihaz;-2,12;-2,24;1,14;8,04
+2. Kat;D03;C6;İklimlendirme;C6-1;Cihaz;-2,12;-2,46;2,61;9,51
+2. Kat;D03;V1;Veri ve diafon;V1-1;Diafon;0,51;-3,86;1,14;8,04
+2. Kat;D03;V1;Veri ve diafon;V1-2;Veri;1,28;1,48;0,38;7,28
+2. Kat;D03;V1;Veri ve diafon;V1-3;Veri;3,42;0,11;0,38;7,28
+2. Kat;D03;V1;Veri ve diafon;V1-4;Veri;7,37;-3,71;0,38;7,28
+2. Kat;D03;Y1;Duman algılama;Y1-1;Algılama;-0,46;-0,39;3,08;9,98
+2. Kat;D03;Y1;Duman algılama;Y1-2;Algılama;4,09;-1,95;3,08;9,98
+2. Kat;D03;Y1;Duman algılama;Y1-3;Algılama;3,55;1,10;3,08;9,98
+2. Kat;D03;Y1;Duman algılama;Y1-4;Algılama;-2,03;2,21;3,08;9,98
+2. Kat;Ortak;O1;Hol ve merdiven;O1-1;Sensör;-2,21;-4,78;3,08;9,98
+2. Kat;Ortak;O1;Hol ve merdiven;O1-2;Armatür;-0,40;-4,87;3,08;9,98
+2. Kat;Ortak;O1;Hol ve merdiven;O1-3;Armatür;1,60;-6,47;3,08;9,98
+2. Kat;Ortak;O1;Hol ve merdiven;O1-4;Armatür;1,60;-8,64;3,08;9,98
+2. Kat;Ortak;O1;Hol ve merdiven;O1-5;Acil aydınlatma;0,61;-4,79;3,08;9,98
+3. Kat;D04;A1;Salon ve mutfak;A1-1;Anahtar;-1,89;-1,65;1,10;11,45
+3. Kat;D04;A1;Salon ve mutfak;A1-2;Armatür;-4,65;-2,50;3,08;13,43
+3. Kat;D04;A1;Salon ve mutfak;A1-3;Armatür;-6,45;-2,50;3,08;13,43
+3. Kat;D04;A1;Salon ve mutfak;A1-4;Armatür;-3,16;-2,50;3,08;13,43
+3. Kat;D04;A1;Salon ve mutfak;A1-5;Armatür;-4,80;-1,22;3,08;13,43
+3. Kat;D04;A1;Salon ve mutfak;A1-6;Armatür;-5,57;1,94;3,08;13,43
+3. Kat;D04;A1;Salon ve mutfak;A1-7;Armatür;-2,80;0,69;3,08;13,43
+3. Kat;D04;A1;Salon ve mutfak;A1-8;Armatür;0,05;0,69;3,08;13,43
+3. Kat;D04;A1;Salon ve mutfak;A1-9;Armatür;0,05;3,20;3,08;13,43
+3. Kat;D04;A1;Salon ve mutfak;A1-10;Armatür;-2,80;3,20;3,08;13,43
+3. Kat;D04;A2;Odalar ve antre;A2-1;Anahtar;0,25;-3,86;1,10;11,45
+3. Kat;D04;A2;Odalar ve antre;A2-2;Armatür;-0,67;-2,40;3,08;13,43
+3. Kat;D04;A2;Odalar ve antre;A2-3;Armatür;-0,67;-0,70;3,08;13,43
+3. Kat;D04;A2;Odalar ve antre;A2-4;Armatür;2,12;-0,70;3,08;13,43
+3. Kat;D04;A2;Odalar ve antre;A2-5;Anahtar;3,12;-1,36;1,10;11,45
+3. Kat;D04;A2;Odalar ve antre;A2-6;Armatür;5,22;-2,00;3,08;13,43
+3. Kat;D04;A2;Odalar ve antre;A2-7;Anahtar;2,98;0,11;1,10;11,45
+3. Kat;D04;A2;Odalar ve antre;A2-8;Armatür;4,52;2,00;3,08;13,43
+3. Kat;D04;A3;Banyo ve teras;A3-1;Anahtar;2,09;-1,33;1,10;11,45
+3. Kat;D04;A3;Banyo ve teras;A3-2;Armatür;1,80;-2,50;3,08;13,43
+3. Kat;D04;A3;Banyo ve teras;A3-3;Armatür;1,80;-3,41;3,08;13,43
+3. Kat;D04;A3;Banyo ve teras;A3-4;Anahtar;1,12;3,87;1,10;11,45
+3. Kat;D04;A3;Banyo ve teras;A3-5;Armatür;-6,60;5,00;3,08;13,43
+3. Kat;D04;A3;Banyo ve teras;A3-6;Armatür;-3,20;5,00;3,08;13,43
+3. Kat;D04;A3;Banyo ve teras;A3-7;Armatür;0,00;5,00;3,08;13,43
+3. Kat;D04;A3;Banyo ve teras;A3-8;Armatür;3,20;5,00;3,08;13,43
+3. Kat;D04;A3;Banyo ve teras;A3-9;Armatür;6,60;5,00;3,08;13,43
+3. Kat;D04;P1;Salon prizleri;P1-1;Priz;1,28;0,47;0,34;10,69
+3. Kat;D04;P1;Salon prizleri;P1-2;Priz;1,28;1,85;0,34;10,69
+3. Kat;D04;P1;Salon prizleri;P1-3;Priz;1,28;2,27;0,34;10,69
+3. Kat;D04;P1;Salon prizleri;P1-4;Priz;1,28;3,36;0,34;10,69
+3. Kat;D04;P1;Salon prizleri;P1-5;Priz;-7,37;3,64;0,34;10,69
+3. Kat;D04;P1;Salon prizleri;P1-6;Priz;-7,37;-2,15;1,18;11,53
+3. Kat;D04;P2;Odalar ve antre;P2-1;Priz;-1,89;-2,66;0,34;10,69
+3. Kat;D04;P2;Odalar ve antre;P2-2;Priz;3,12;-1,89;0,34;10,69
+3. Kat;D04;P2;Odalar ve antre;P2-3;Priz;4,22;-0,11;0,34;10,69
+3. Kat;D04;P2;Odalar ve antre;P2-4;Priz;6,92;-0,11;0,34;10,69
+3. Kat;D04;P2;Odalar ve antre;P2-5;Priz;7,37;-3,52;0,34;10,69
+3. Kat;D04;P2;Odalar ve antre;P2-6;Priz;3,12;-3,36;0,34;10,69
+3. Kat;D04;P2;Odalar ve antre;P2-7;Priz;3,50;0,11;0,34;10,69
+3. Kat;D04;P2;Odalar ve antre;P2-8;Priz;5,89;0,11;0,34;10,69
+3. Kat;D04;P2;Odalar ve antre;P2-9;Priz;7,37;3,68;0,34;10,69
+3. Kat;D04;P3;Tezgâh prizleri;P3-1;Priz;-4,10;-3,86;1,19;11,54
+3. Kat;D04;P3;Tezgâh prizleri;P3-2;Priz;-5,48;-3,86;1,19;11,54
+3. Kat;D04;P3;Tezgâh prizleri;P3-3;Priz;-6,96;-3,86;1,19;11,54
+3. Kat;D04;P4;Teras prizi;P4-1;Priz;1,41;4,15;0,64;10,99
+3. Kat;D04;C1;Fırın;C1-1;Cihaz;-3,44;-3,86;0,60;10,95
+3. Kat;D04;C2;Ocak;C2-1;Cihaz;-4,79;-3,86;0,60;10,95
+3. Kat;D04;C3;Bulaşık makinesi;C3-1;Cihaz;-6,92;-3,86;0,60;10,95
+3. Kat;D04;C4;Buzdolabı;C4-1;Cihaz;-2,61;-3,86;0,60;10,95
+3. Kat;D04;C5;Çamaşır makinesi;C5-1;Cihaz;-2,12;-2,24;1,14;11,49
+3. Kat;D04;C6;İklimlendirme;C6-1;Cihaz;-2,12;-2,46;2,61;12,96
+3. Kat;D04;V1;Veri ve diafon;V1-1;Diafon;0,51;-3,86;1,14;11,49
+3. Kat;D04;V1;Veri ve diafon;V1-2;Veri;1,28;1,48;0,38;10,73
+3. Kat;D04;V1;Veri ve diafon;V1-3;Veri;3,42;0,11;0,38;10,73
+3. Kat;D04;V1;Veri ve diafon;V1-4;Veri;7,37;-3,71;0,38;10,73
+3. Kat;D04;Y1;Duman algılama;Y1-1;Algılama;-0,46;-0,39;3,08;13,43
+3. Kat;D04;Y1;Duman algılama;Y1-2;Algılama;4,09;-1,95;3,08;13,43
+3. Kat;D04;Y1;Duman algılama;Y1-3;Algılama;3,55;1,10;3,08;13,43
+3. Kat;D04;Y1;Duman algılama;Y1-4;Algılama;-2,03;2,21;3,08;13,43
+3. Kat;Ortak;O1;Hol ve merdiven;O1-1;Sensör;-2,21;-4,78;3,08;13,43
+3. Kat;Ortak;O1;Hol ve merdiven;O1-2;Armatür;-0,40;-4,87;3,08;13,43
+3. Kat;Ortak;O1;Hol ve merdiven;O1-3;Armatür;1,60;-6,47;3,08;13,43
+3. Kat;Ortak;O1;Hol ve merdiven;O1-4;Armatür;1,60;-8,64;3,08;13,43
+3. Kat;Ortak;O1;Hol ve merdiven;O1-5;Acil aydınlatma;0,61;-4,79;3,08;13,43
